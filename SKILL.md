@@ -68,9 +68,9 @@ Before scoring any content, locate both reference documents:
 
 ```
 1. Voice guide: tone-of-voice.md (project root)
-   Check COS: gates.tone_of_voice_path
-2. AI content guide: # Content standards are inlined in agents
-   (or .claude/docs/core-methodology/ai-content-generation-guide.md in deployed projects)
+   Check your project config for the tone-of-voice file path
+2. AI content guide: inline your content standards, or
+   (or point to your own AI content guide / banned-words list)
 ```
 
 If no voice guide exists: **STOP** - Content creation is blocked.
@@ -243,7 +243,7 @@ or terms that we included in that document."  # TOO LONG FOR SMS
 
 **Voice guide location:** `tone-of-voice.md` in project root
 
-**AI content guide location:** `# Content standards are inlined in agents`
+**AI content guide location:** inline, or your own content-standards file
 
 **Blocking gate:** No content creation without voice guide
 
